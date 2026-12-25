@@ -12,13 +12,9 @@
       - { dir: database     }    
       - { dir: backend      }
       - { dir: frontend     }
-      - { dir: ingress.yaml }
     delete_targets: 
       - { kind: Deployment, name: backend }
       - { kind: Deployment, name: frontend }
-      - { kind: Service,    name: backend }
-      - { kind: Service,    name: frontend }
-      - { kind: Ingress,    name: fullstack-ingress }
       - { kind: pod,        name: "-l app=backend" }
       - { kind: pod,        name: "-l app=frontend" }
 
